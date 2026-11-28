@@ -51,66 +51,6 @@ module.exports = [
     year: "",
   },
   {
-    slug: "transmetron",
-    metaTitle: "Transmetron — WordPress Site Built with BEM",
-    metaDescription:
-      "Case study: a WordPress and Bricks Builder front end built from scratch on a scalable BEM architecture, with fluid typography for a drug testing company.",
-    title: "Transmetron",
-    subtitle: "A scalable front end built from scratch on a BEM architecture",
-    type: "client",
-    categories: ["WordPress Development", "Website Design"],
-    featured: true,
-    summary:
-      "The front end of a drug testing, training and supplies company in Salt Lake City, built from scratch in WordPress and Bricks Builder on a scalable BEM class architecture.",
-    objective:
-      "Build a front end that stays consistent and easy to extend as the business adds services, courses and products.",
-    role: "Front-end development and WordPress implementation in Bricks Builder.",
-    tech: ["WordPress", "Bricks Builder", "BEM", "Fluid typography", "HTML", "CSS"],
-    approach: [
-      "Structured every component with the BEM (Block Element Modifier) methodology so styles stay predictable and reusable.",
-      "Used fluid spacing and typography so the layout scales smoothly between screen sizes instead of jumping at breakpoints.",
-      "Built the pages from scratch rather than on a pre-made theme, keeping the markup lean.",
-    ],
-    outcome:
-      "A live site with a consistent, responsive layout and a class system that new pages can reuse.",
-    image: "/assets/img/projects/transmetron.png",
-    imageWidth: 1200,
-    imageHeight: 800,
-    imageAlt: "Homepage of the Transmetron website",
-    liveUrl: "https://transmetron.com/",
-    year: "",
-  },
-  {
-    slug: "taylor-lp",
-    metaTitle: "Taylor LP — Mockup to WordPress Website",
-    metaDescription:
-      "Case study: design mockups turned into a responsive, fully functional WordPress website in Bricks Builder for a lightning protection company.",
-    title: "Taylor LP",
-    subtitle: "Design mockups turned into a working lightning protection website",
-    type: "client",
-    categories: ["WordPress Development", "Website Design"],
-    featured: true,
-    summary:
-      "A website for a lightning protection company, taken from design mockups to a fully functional WordPress build in Bricks Builder.",
-    objective:
-      "Turn the approved mockups into a working site with clear navigation, so visitors can quickly find the company's systems, principles and projects.",
-    role: "WordPress development and front-end implementation.",
-    tech: ["WordPress", "Bricks Builder", "HTML", "CSS"],
-    approach: [
-      "Rebuilt each mockup section faithfully in Bricks Builder.",
-      "Set up intuitive navigation across the main areas of the site.",
-      "Built a flexible layout system so the pages stay responsive on every device size.",
-    ],
-    outcome:
-      "A live, fully functional website that matches the mockups and works across devices.",
-    image: "/assets/img/projects/taylor-lp.png",
-    imageWidth: 1200,
-    imageHeight: 800,
-    imageAlt: "Homepage of the Taylor Lightning Protection website",
-    liveUrl: "https://taylor-lp.com/",
-    year: "",
-  },
-  {
     slug: "stitch-print",
     metaTitle: "Stitch Print — Figma to WordPress Build",
     metaDescription:
@@ -138,6 +78,48 @@ module.exports = [
     imageHeight: 800,
     imageAlt: "Homepage of the Stitch Print website",
     liveUrl: "https://stitchprint.com/",
+    year: "",
+  },
+  {
+    slug: "kodiak-heating-and-air",
+    metaTitle: "Kodiak Heating and Air — Bricks Builder Website",
+    metaDescription:
+      "A WordPress website built in Bricks Builder for an HVAC company serving the Wasatch Front and Tooele County, Utah.",
+    title: "Kodiak Heating and Air",
+    subtitle: "An HVAC services website built to bring in quote requests",
+    type: "client",
+    categories: ["WordPress Development", "Website Design"],
+    featured: true,
+    summary:
+      "A website for a heating and air company serving the Wasatch Front and Tooele County, built in WordPress and Bricks Builder with clear service pages and quote calls to action.",
+    role: "WordPress development and front-end build in Bricks Builder.",
+    tech: ["WordPress", "Bricks Builder", "HTML", "CSS"],
+    image: "/assets/img/projects/kodiak-heating-and-air.png",
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Homepage of the Kodiak Heating and Air website",
+    liveUrl: "https://kodiakheatingandairut.com/",
+    year: "",
+  },
+  {
+    slug: "acadiana-portable-buildings",
+    metaTitle: "Acadiana Portable Buildings — Bricks Builder Website",
+    metaDescription:
+      "A WordPress website built in Bricks Builder for a portable buildings and carports dealer in Lafayette and Lake Charles, Louisiana.",
+    title: "Acadiana Portable Buildings",
+    subtitle: "A product-led website for portable buildings and carports",
+    type: "client",
+    categories: ["WordPress Development", "Website Design"],
+    featured: true,
+    summary:
+      "A website for a portable buildings and carports dealer in Lafayette and Lake Charles, Louisiana, built in WordPress and Bricks Builder around its wooden and metal building ranges and locations.",
+    role: "WordPress development and front-end build in Bricks Builder.",
+    tech: ["WordPress", "Bricks Builder", "HTML", "CSS"],
+    image: "/assets/img/projects/acadiana-portable-buildings.png",
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Homepage of the Acadiana Portable Buildings website",
+    liveUrl: "https://acadianaportablebuildings.com/",
     year: "",
   },
 ];
