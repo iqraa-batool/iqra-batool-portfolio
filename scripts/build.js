@@ -196,6 +196,7 @@ function footer(current) {
       <ul class="footer__nav">
         ${NAV.map((n) => `<li><a href="${anchor(home, n.id)}">${n.label}</a></li>`).join("")}
         <li><a href="${anchor(home, "contact")}">Contact</a></li>
+        <li><a href="https://blog.ibnova.dev/">Blog: IB NOVA</a></li>
       </ul>
       <div class="footer__contact">
         ${email ? `<a href="mailto:${esc(email)}">${esc(email)}</a>` : ""}
